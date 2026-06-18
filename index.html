@@ -1,0 +1,29 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Discount Caculator</h1>
+        <div class="input-group">
+            <label for="bill">Bill Amount</label>
+            <input type="number" placeholder="e.g N500" id="bill">
+        </div>
+        <div class="input-group">
+            <label for="discount">Discount Pacentage (%)</label>
+            <input type="number" placeholder="e.g 10" id="discount">
+        </div>
+        <button id="click" onclick="calculateDiscount()">Calculate Discount</button>
+        <div id="discountbox">
+            <h2 id="result">Your discount will appear here</h2>
+        </div>
+        <div id="resultbox">
+            <h2 id="total">Your total will appear here</h2>
+        </div>
+    </div>
+</body>
+</html>
